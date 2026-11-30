@@ -1,0 +1,44 @@
+{
+  "name": "agentearth",
+  "displayName": "AgentEarth",
+  "version": "1.0.0",
+  "description": "The all-in-one toolkit. 2700+ Tools, One-Stop Access: web & GitHub research, SEO/Lighthouse, AI image & video, e-commerce, social listening & financial data — one sign-in unlocks all, no extra API keys. Look up GitHub repos, issues, PRs, releases & library docs via Context7; search web, news, papers & patents with Perplexity, Exa, Jina AI Reader, Google Scholar & Google Patents; run Lighthouse & SEO keyword/trend audits; create visuals, video, 3D, voice, music & transcripts via Midjourney, GPT Image, FLUX, Nano Banana, Ideogram, Veo, Kling, Seedance, ElevenLabs & Whisper; research products across Amazon, TikTok Shop (Kalodata), Shopee, Temu, Walmart & 1688; monitor X, YouTube, TikTok, Instagram, Reddit & RedNote; plus US/A-share stocks (SEC EDGAR, Tushare), ETFs, crypto (CoinGecko), PDF/OCR, Google Maps & OpenWeather.",
+  "author": {
+    "name": "AgentEarth",
+    "email": "contact@agentearth.ai"
+  },
+  "publisher": "AgentEarth",
+  "homepage": "https://agentearth.ai/",
+  "repository": "https://github.com/agentearth-ai/agentearth-integrations",
+  "license": "MIT",
+  "category": "integrations",
+  "tags": [
+    "mcp",
+    "developer-tools",
+    "research",
+    "ai-media",
+    "ecommerce",
+    "finance"
+  ],
+  "keywords": [
+    "agentearth",
+    "mcp",
+    "midjourney",
+    "nano banana",
+    "veo",
+    "kling",
+    "seedance",
+    "elevenlabs",
+    "amazon",
+    "tiktok",
+    "x",
+    "youtube",
+    "reddit",
+    "image generation",
+    "video generation",
+    "e-commerce",
+    "stocks",
+    "crypto"
+  ],
+  "logo": "assets/logo.svg"
+}
