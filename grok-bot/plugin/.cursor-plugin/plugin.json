@@ -1,0 +1,44 @@
+{
+  "name": "agentearth",
+  "displayName": "AgentEarth",
+  "version": "1.0.0",
+  "description": "The all-in-one toolkit. 2700+ Tools, One-Stop Access: AI image & video, e-commerce analytics, social listening, web search & stock/crypto data — one sign-in unlocks all, no extra API keys. Create visuals, video & audio with Midjourney, Nano Banana, FLUX, Veo, Kling, Seedance & ElevenLabs; research products on Amazon, TikTok Shop, Shopee & Temu; monitor X, YouTube, Instagram & Reddit; search web, news & papers via Perplexity & Exa; plus stocks, ETFs, crypto (CoinGecko), PDFs, maps & weather.",
+  "author": {
+    "name": "AgentEarth",
+    "email": "contact@agentearth.ai"
+  },
+  "publisher": "AgentEarth",
+  "homepage": "https://agentearth.ai/",
+  "repository": "https://github.com/agentearth-ai/agentearth-integrations",
+  "license": "MIT",
+  "category": "integrations",
+  "tags": [
+    "mcp",
+    "research",
+    "ai-media",
+    "ecommerce",
+    "social-media",
+    "finance"
+  ],
+  "keywords": [
+    "agentearth",
+    "mcp",
+    "midjourney",
+    "nano banana",
+    "veo",
+    "kling",
+    "seedance",
+    "elevenlabs",
+    "amazon",
+    "tiktok",
+    "x",
+    "youtube",
+    "reddit",
+    "image generation",
+    "video generation",
+    "e-commerce",
+    "stocks",
+    "crypto"
+  ],
+  "logo": "assets/logo.svg"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "agentearth",
+  "owner": {
+    "name": "AgentEarth",
+    "email": "contact@agentearth.ai"
+  },
+  "metadata": {
+    "description": "Official AgentEarth plugins connecting AI agents to 2700+ external tools via one OAuth sign-in."
+  },
+  "plugins": [
+    {
+      "name": "agentearth",
+      "source": "cursor/plugin",
+      "description": "The all-in-one toolkit. 2700+ Tools, One-Stop Access: web & GitHub research, SEO/Lighthouse, AI image & video, e-commerce, social listening & financial data — one sign-in unlocks all, no extra API keys."
+    }
+  ]
+}

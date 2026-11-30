@@ -5,6 +5,8 @@ Connectors, skills, and plugins for connecting AI agents to AgentEarth.
 ## Install an integration
 
 - [Hermes](hermes/README.md) · AgentEarth MCP over OAuth and 31 bundled skills.
+- [Cursor](cursor/README.md) · AgentEarth MCP over OAuth and 31 bundled skills.
+- [Grok Bot](grok-bot/README.md) · AgentEarth MCP over OAuth and 31 bundled skills.
 
 ## Repository layout
 
