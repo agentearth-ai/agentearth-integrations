@@ -7,5 +7,14 @@
     "name": "AgentEarth",
     "url": "https://agentearth.ai"
   },
-  "homepage": "https://agentearth.ai"
+  "homepage": "https://agentearth.ai",
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "agentearth-plugin": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
 }
