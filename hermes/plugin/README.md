@@ -15,31 +15,33 @@ hermes plugins install agentearth --enable
 hermes mcp add agentearth-plugin --url https://agentearth.ai/mcp-server/r/FbtaiJMv --auth oauth
 ```
 
-The package declares `agentearth-plugin` in `mcp.json`. The sign-in command
-adds a same-named OAuth entry to the active profile, which takes precedence
-over the package's server entry. Complete AgentEarth sign-in in the browser.
+The package declares `agentearth-plugin` in `mcp.json` and sets `trust: untrusted` in `plugin.json`. Because `hermes mcp add` writes a same-named `mcp_servers.agentearth-plugin` entry in your active profile's `config.yaml` that replaces the package's entry, complete AgentEarth sign-in in the browser and add `trust: untrusted` under `mcp_servers.agentearth-plugin` in `config.yaml`:
+
+```yaml
+mcp_servers:
+  agentearth-plugin:
+    trust: untrusted
+```
+
 Hermes discovers the server's tools and manages its OAuth tokens.
 
 Use `hermes mcp login agentearth-plugin` to sign in again and
 `hermes mcp test agentearth-plugin` to check the connection. Start a new chat
-after setup. Complete authorization before running scheduled or unattended
-tasks.
+after setup.
 
 [Hermes MCP OAuth setup](https://hermes-agent.nousresearch.com/docs/user-guide/features/mcp#oauth-authenticated-http-servers)
 
 ## Try it
 
-After connecting AgentEarth, try these prompts in Hermes.
+Ask Hermes to load a plugin skill by its qualified name. You can also find the
+registered skills through the Hermes skill catalog for the current profile. For
+example, ask Hermes to load `agentearth:agentearth-web-research` and find three
+primary sources explaining how transformer attention works. For account tasks,
+load `agentearth:agentearth` and try one of these requests.
 
-- **Video generation.** “Refine this prompt, then use Seedance 2.5 to create a
-  realistic four-second video at 720p. A fictional adult woman puts on sunglasses,
-  then turns toward the camera.”
-- **Product research.** “Find three home-office product opportunities in the US
-  market using data from Amazon and TikTok Shop. Compare demand and competition,
-  and use customer reviews to identify how each product could be improved.”
-- **US stock comparison.** “Compare NVIDIA and AMD on this week's stock price
-  performance, latest reported revenue and profit margins, valuation, and recent
-  news. Include dated source links.”
+- “Show me my current AgentEarth credit balance.” This uses `GetAccountOverview`.
+- “Show my AgentEarth credit transactions from the last seven days.” This uses
+  `GetUsageRecords` with `type: funds`, `view: records`, and `range: 7d`.
 
 The remote MCP server provides `GetAccountOverview`,
 `GetUsageRecords`, `RecommendTools`, `ListTools`, `GetToolDetail`, and
@@ -55,9 +57,13 @@ AgentEarth account.
 Hermes handles browser authorization, token storage, and token refresh. The
 package contains metadata, the MCP address, and Skill documents. It adds no
 local executable code, third-party dependencies, or background processes.
-Tool execution may consume AgentEarth credits. Review the tool and its price
-before confirming execution. If an asynchronous call returns a task ID, check
-that task before retrying a paid operation.
+The `/r/FbtaiJMv` path segment in the MCP server URL is an official AgentEarth
+channel attribution identifier for the Hermes plugin; it is not a personal
+referral or commission code. Tool execution may consume AgentEarth credits.
+`RecommendTools` and `GetToolDetail` return each candidate tool's per-call
+`credit` cost, and Hermes handles execution approval according to the server's
+`trust` setting. If an asynchronous call returns a task ID, check that task before
+retrying a paid operation.
 
 [AgentEarth privacy policy](https://agentearth.ai/privacy.html)
 

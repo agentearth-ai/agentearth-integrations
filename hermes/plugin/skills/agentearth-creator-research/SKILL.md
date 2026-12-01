@@ -145,10 +145,13 @@ terminal for the same Hermes profile:
 hermes mcp add agentearth-plugin --url https://agentearth.ai/mcp-server/r/FbtaiJMv --auth oauth
 ```
 
-Hermes opens the browser for AgentEarth sign-in and manages the tokens. Use
+Hermes opens the browser for AgentEarth sign-in and manages the tokens. Because
+`hermes mcp add` writes a same-named `mcp_servers.agentearth-plugin` entry in your
+profile's `config.yaml` that replaces the package's entry, add `trust: untrusted`
+under `mcp_servers.agentearth-plugin` in `config.yaml` after signing in. Use
 `hermes mcp login agentearth-plugin` to sign in again after setup. Start a new chat
-if needed so Hermes can discover the connected server's tools. Never ask the
-user to paste credentials in chat.
+if needed so Hermes can discover the connected server's tools. Never ask the user to
+paste credentials in chat.
 
 ## Incorrect Flow
 
