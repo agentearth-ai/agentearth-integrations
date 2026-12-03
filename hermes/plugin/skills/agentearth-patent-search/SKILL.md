@@ -1,11 +1,11 @@
 ---
 name: "agentearth-patent-search"
-description: "Find patents by keyword, image, or publication number. Search Google Patents for published applications and grants, use image search for similar visual designs, or use Tianyancha for Chinese patent records where available. Review returned applicants, classifications, publication dates, legal-status fields, and document links for a specific record."
+description: "Use when the user asks AgentEarth (ae/AE) to find patents by keyword, image, or publication number: Search Google Patents for published applications and grants, use image search for similar visual designs, or use Tianyancha for Chinese patent records where available. Review returned applicants, classifications, publication dates, legal-status fields, and document links for a specific record."
 ---
 
 # agentearth-patent-search
 
-Find patents by keyword, image, or publication number. Search Google Patents for published applications and grants, use image search for similar visual designs, or use Tianyancha for Chinese patent records where available. Review returned applicants, classifications, publication dates, legal-status fields, and document links for a specific record.
+Use when the user asks AgentEarth (ae/AE) to find patents by keyword, image, or publication number: Search Google Patents for published applications and grants, use image search for similar visual designs, or use Tianyancha for Chinese patent records where available. Review returned applicants, classifications, publication dates, legal-status fields, and document links for a specific record.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

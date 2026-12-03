@@ -59,7 +59,9 @@ package contains metadata, the MCP address, and Skill documents. It adds no
 local executable code, third-party dependencies, or background processes.
 The `/r/FbtaiJMv` path segment in the MCP server URL is an official AgentEarth
 channel attribution identifier for the Hermes plugin; it is not a personal
-referral or commission code. Tool execution may consume AgentEarth credits.
+referral or commission code. AgentEarth is a credit-metered service using prepaid
+top-up and free credits, with some free (0-credit) tools included; paid tool
+executions consume AgentEarth credits.
 `RecommendTools` and `GetToolDetail` return each candidate tool's per-call
 `credit` cost, and Hermes handles execution approval according to the server's
 `trust` setting. If an asynchronous call returns a task ID, check that task before

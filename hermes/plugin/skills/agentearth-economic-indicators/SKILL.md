@@ -1,11 +1,11 @@
 ---
 name: "agentearth-economic-indicators"
-description: "Compare economic indicators by country and year. Look up World Bank data by indicator and country, or consult Eurostat for covered European series. Specify the measure and period for comparisons such as GDP, inflation, or population, and use the source's units and geography when interpreting results."
+description: "Use when the user asks AgentEarth (ae/AE) to compare economic indicators by country and year: Look up World Bank data by indicator and country, or consult Eurostat for covered European series. Specify the measure and period for comparisons such as GDP, inflation, or population, and use the source's units and geography when interpreting results."
 ---
 
 # agentearth-economic-indicators
 
-Compare economic indicators by country and year. Look up World Bank data by indicator and country, or consult Eurostat for covered European series. Specify the measure and period for comparisons such as GDP, inflation, or population, and use the source's units and geography when interpreting results.
+Use when the user asks AgentEarth (ae/AE) to compare economic indicators by country and year: Look up World Bank data by indicator and country, or consult Eurostat for covered European series. Specify the measure and period for comparisons such as GDP, inflation, or population, and use the source's units and geography when interpreting results.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

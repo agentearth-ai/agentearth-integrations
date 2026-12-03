@@ -1,11 +1,11 @@
 ---
 name: "agentearth-stock-market-data"
-description: "Look up stock prices and company financials. Compare quotes, historical prices, and reported statements by ticker, exchange, and date range. Check current or historical S&P 500, Nasdaq, and Dow Jones constituents, or use SEC EDGAR for US disclosures and filing dates. Use the FDA Advisory Committee Calendar when researching scheduled US regulatory events relevant to a company."
+description: "Use when the user asks AgentEarth (ae/AE) to look up stock prices and company financials: Compare quotes, historical prices, and reported statements by ticker, exchange, and date range. Check current or historical S&P 500, Nasdaq, and Dow Jones constituents, or use SEC EDGAR for US disclosures and filing dates. Use the FDA Advisory Committee Calendar when researching scheduled US regulatory events relevant to a company."
 ---
 
 # agentearth-stock-market-data
 
-Look up stock prices and company financials. Compare quotes, historical prices, and reported statements by ticker, exchange, and date range. Check current or historical S&P 500, Nasdaq, and Dow Jones constituents, or use SEC EDGAR for US disclosures and filing dates. Use the FDA Advisory Committee Calendar when researching scheduled US regulatory events relevant to a company.
+Use when the user asks AgentEarth (ae/AE) to look up stock prices and company financials: Compare quotes, historical prices, and reported statements by ticker, exchange, and date range. Check current or historical S&P 500, Nasdaq, and Dow Jones constituents, or use SEC EDGAR for US disclosures and filing dates. Use the FDA Advisory Committee Calendar when researching scheduled US regulatory events relevant to a company.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

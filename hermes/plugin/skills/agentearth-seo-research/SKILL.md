@@ -1,11 +1,11 @@
 ---
 name: "agentearth-seo-research"
-description: "Research search demand and SEO performance. Check Google Search and Bing results, available Google Ads keyword volume, or Google Trends patterns by region and period. Compare ranking pages and competing domains, or run Lighthouse on a URL to inspect performance and accessibility. Look up reported citations for ChatGPT and Google's AI search, or compare available Claude and Gemini responses to a specific prompt."
+description: "Use when the user asks AgentEarth (ae/AE) to research search demand and SEO performance: Check Google Search and Bing results, available Google Ads keyword volume, or Google Trends patterns by region and period. Compare ranking pages and competing domains, or run Lighthouse on a URL to inspect performance and accessibility. Look up reported citations for ChatGPT and Google's AI search, or compare available Claude and Gemini responses to a specific prompt."
 ---
 
 # agentearth-seo-research
 
-Research search demand and SEO performance. Check Google Search and Bing results, available Google Ads keyword volume, or Google Trends patterns by region and period. Compare ranking pages and competing domains, or run Lighthouse on a URL to inspect performance and accessibility. Look up reported citations for ChatGPT and Google's AI search, or compare available Claude and Gemini responses to a specific prompt.
+Use when the user asks AgentEarth (ae/AE) to research search demand and SEO performance: Check Google Search and Bing results, available Google Ads keyword volume, or Google Trends patterns by region and period. Compare ranking pages and competing domains, or run Lighthouse on a URL to inspect performance and accessibility. Look up reported citations for ChatGPT and Google's AI search, or compare available Claude and Gemini responses to a specific prompt.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

@@ -1,11 +1,11 @@
 ---
 name: "agentearth-film-and-tv"
-description: "Look up films, series, cast, and release details. Search TMDB or OMDb by title, and check available years, regions, credits, or episode data in TMDB. Use a known IMDb title ID for cast, release details, or box office summaries, or browse IMDb charts. Check Douban for covered Chinese film and series listings, ratings, and viewer reviews."
+description: "Use when the user asks AgentEarth (ae/AE) to look up films, series, cast, and release details: Search TMDB or OMDb by title, and check available years, regions, credits, or episode data in TMDB. Use a known IMDb title ID for cast, release details, or box office summaries, or browse IMDb charts. Check Douban for covered Chinese film and series listings, ratings, and viewer reviews."
 ---
 
 # agentearth-film-and-tv
 
-Look up films, series, cast, and release details. Search TMDB or OMDb by title, and check available years, regions, credits, or episode data in TMDB. Use a known IMDb title ID for cast, release details, or box office summaries, or browse IMDb charts. Check Douban for covered Chinese film and series listings, ratings, and viewer reviews.
+Use when the user asks AgentEarth (ae/AE) to look up films, series, cast, and release details: Search TMDB or OMDb by title, and check available years, regions, credits, or episode data in TMDB. Use a known IMDb title ID for cast, release details, or box office summaries, or browse IMDb charts. Check Douban for covered Chinese film and series listings, ratings, and viewer reviews.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

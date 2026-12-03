@@ -1,11 +1,11 @@
 ---
 name: "agentearth-marketplace-research"
-description: "Compare product listings, prices, and seller options. Look up offers on Google Shopping, Amazon, Walmart, or AliExpress, or use a known ASIN to check public Amazon A+ Content. Use the country storefront and product or category ID when available to examine sales or category history on Amazon, Walmart, Temu, and Shopee. Compare ratings, prices, and sellers using the fields returned for that marketplace."
+description: "Use when the user asks AgentEarth (ae/AE) to compare product listings, prices, and seller options: Look up offers on Google Shopping, Amazon, Walmart, or AliExpress, or use a known ASIN to check public Amazon A+ Content. Use the country storefront and product or category ID when available to examine sales or category history on Amazon, Walmart, Temu, and Shopee. Compare ratings, prices, and sellers using the fields returned for that marketplace."
 ---
 
 # agentearth-marketplace-research
 
-Compare product listings, prices, and seller options. Look up offers on Google Shopping, Amazon, Walmart, or AliExpress, or use a known ASIN to check public Amazon A+ Content. Use the country storefront and product or category ID when available to examine sales or category history on Amazon, Walmart, Temu, and Shopee. Compare ratings, prices, and sellers using the fields returned for that marketplace.
+Use when the user asks AgentEarth (ae/AE) to compare product listings, prices, and seller options: Look up offers on Google Shopping, Amazon, Walmart, or AliExpress, or use a known ASIN to check public Amazon A+ Content. Use the country storefront and product or category ID when available to examine sales or category history on Amazon, Walmart, Temu, and Shopee. Compare ratings, prices, and sellers using the fields returned for that marketplace.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

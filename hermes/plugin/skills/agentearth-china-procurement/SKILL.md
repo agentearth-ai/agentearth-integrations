@@ -1,11 +1,11 @@
 ---
 name: "agentearth-china-procurement"
-description: "Find mainland Chinese tenders and award notices. Use Zhiliao Tender Search (Zhiliaobiaoxun) to locate public procurement notices and historical winning bid prices by product, region, and date where supported. Look up procurement notices linked to a specific company in Qichacha, and filter by its role or by the type of notice."
+description: "Use when the user asks AgentEarth (ae/AE) to find mainland Chinese tenders and award notices: Use Zhiliao Tender Search (Zhiliaobiaoxun) to locate public procurement notices and historical winning bid prices by product, region, and date where supported. Look up procurement notices linked to a specific company in Qichacha, and filter by its role or by the type of notice."
 ---
 
 # agentearth-china-procurement
 
-Find mainland Chinese tenders and award notices. Use Zhiliao Tender Search (Zhiliaobiaoxun) to locate public procurement notices and historical winning bid prices by product, region, and date where supported. Look up procurement notices linked to a specific company in Qichacha, and filter by its role or by the type of notice.
+Use when the user asks AgentEarth (ae/AE) to find mainland Chinese tenders and award notices: Use Zhiliao Tender Search (Zhiliaobiaoxun) to locate public procurement notices and historical winning bid prices by product, region, and date where supported. Look up procurement notices linked to a specific company in Qichacha, and filter by its role or by the type of notice.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

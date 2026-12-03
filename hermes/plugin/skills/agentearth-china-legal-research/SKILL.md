@@ -1,11 +1,11 @@
 ---
 name: "agentearth-china-legal-research"
-description: "Find mainland Chinese legislation and published cases. Search PKULaw for regulations and decisions by topic, document number, court, or region where available. Use Qichacha to look up company-related judicial records where covered, using the legal entity or case identifier to narrow the search."
+description: "Use when the user asks AgentEarth (ae/AE) to find mainland Chinese legislation and published cases: Search PKULaw for regulations and decisions by topic, document number, court, or region where available. Use Qichacha to look up company-related judicial records where covered, using the legal entity or case identifier to narrow the search."
 ---
 
 # agentearth-china-legal-research
 
-Find mainland Chinese legislation and published cases. Search PKULaw for regulations and decisions by topic, document number, court, or region where available. Use Qichacha to look up company-related judicial records where covered, using the legal entity or case identifier to narrow the search.
+Use when the user asks AgentEarth (ae/AE) to find mainland Chinese legislation and published cases: Search PKULaw for regulations and decisions by topic, document number, court, or region where available. Use Qichacha to look up company-related judicial records where covered, using the legal entity or case identifier to narrow the search.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

@@ -1,11 +1,11 @@
 ---
 name: "agentearth-github-research"
-description: "Look up public code and project activity on GitHub. Find repositories, files, issues, pull requests, and releases, then inspect available comments, reviews, and changes for a specific repository or reference. Use Context7 to identify an open-source library and look up available documentation and code examples. Provide a repository link or the library name and the API you need."
+description: "Use when the user asks AgentEarth (ae/AE) to look up public code and project activity on GitHub: Find repositories, files, issues, pull requests, and releases, then inspect available comments, reviews, and changes for a specific repository or reference. Use Context7 to identify an open-source library and look up available documentation and code examples. Provide a repository link or the library name and the API you need."
 ---
 
 # agentearth-github-research
 
-Look up public code and project activity on GitHub. Find repositories, files, issues, pull requests, and releases, then inspect available comments, reviews, and changes for a specific repository or reference. Use Context7 to identify an open-source library and look up available documentation and code examples. Provide a repository link or the library name and the API you need.
+Use when the user asks AgentEarth (ae/AE) to look up public code and project activity on GitHub: Find repositories, files, issues, pull requests, and releases, then inspect available comments, reviews, and changes for a specific repository or reference. Use Context7 to identify an open-source library and look up available documentation and code examples. Provide a repository link or the library name and the API you need.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.
