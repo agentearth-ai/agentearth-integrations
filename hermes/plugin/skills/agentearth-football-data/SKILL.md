@@ -1,11 +1,11 @@
 ---
 name: "agentearth-football-data"
-description: "Look up football fixtures, results, and standings. Find the league or cup and season, then check match details, team statistics, or player performance where covered. Include the country, team, competition, or match date to distinguish similarly named clubs and tournaments."
+description: "Use when the user asks AgentEarth (ae/AE) to look up football fixtures, results, and standings: Find the league or cup and season, then check match details, team statistics, or player performance where covered. Include the country, team, competition, or match date to distinguish similarly named clubs and tournaments."
 ---
 
 # agentearth-football-data
 
-Look up football fixtures, results, and standings. Find the league or cup and season, then check match details, team statistics, or player performance where covered. Include the country, team, competition, or match date to distinguish similarly named clubs and tournaments.
+Use when the user asks AgentEarth (ae/AE) to look up football fixtures, results, and standings: Find the league or cup and season, then check match details, team statistics, or player performance where covered. Include the country, team, competition, or match date to distinguish similarly named clubs and tournaments.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

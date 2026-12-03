@@ -1,11 +1,11 @@
 ---
 name: "agentearth-speech-production"
-description: "Turn written text into spoken audio. Choose a supported voice, language, and delivery style with ElevenLabs, Deepgram, Inworld, Qwen TTS, Kokoro, or Chatterbox. Use ElevenLabs for supported multilingual dubbing or F5-TTS with a reference recording when you have permission to use the voice."
+description: "Use when the user asks AgentEarth (ae/AE) to turn written text into spoken audio: Choose a supported voice, language, and delivery style with ElevenLabs, Deepgram, Inworld, Qwen TTS, Kokoro, or Chatterbox. Use ElevenLabs for supported multilingual dubbing or F5-TTS with a reference recording when you have permission to use the voice."
 ---
 
 # agentearth-speech-production
 
-Turn written text into spoken audio. Choose a supported voice, language, and delivery style with ElevenLabs, Deepgram, Inworld, Qwen TTS, Kokoro, or Chatterbox. Use ElevenLabs for supported multilingual dubbing or F5-TTS with a reference recording when you have permission to use the voice.
+Use when the user asks AgentEarth (ae/AE) to turn written text into spoken audio: Choose a supported voice, language, and delivery style with ElevenLabs, Deepgram, Inworld, Qwen TTS, Kokoro, or Chatterbox. Use ElevenLabs for supported multilingual dubbing or F5-TTS with a reference recording when you have permission to use the voice.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

@@ -1,11 +1,11 @@
 ---
 name: "agentearth-academic-literature"
-description: "Find academic papers and citation trails. Search Google Scholar and OpenAlex by topic, author, or title, or look up arXiv and alphaXiv preprints. Use a DOI or arXiv identifier to resolve an exact work where supported. Gather abstracts, bibliographic details, references, or accessible source links for a review."
+description: "Use when the user asks AgentEarth (ae/AE) to find academic papers and citation trails: Search Google Scholar and OpenAlex by topic, author, or title, or look up arXiv and alphaXiv preprints. Use a DOI or arXiv identifier to resolve an exact work where supported. Gather abstracts, bibliographic details, references, or accessible source links for a review."
 ---
 
 # agentearth-academic-literature
 
-Find academic papers and citation trails. Search Google Scholar and OpenAlex by topic, author, or title, or look up arXiv and alphaXiv preprints. Use a DOI or arXiv identifier to resolve an exact work where supported. Gather abstracts, bibliographic details, references, or accessible source links for a review.
+Use when the user asks AgentEarth (ae/AE) to find academic papers and citation trails: Search Google Scholar and OpenAlex by topic, author, or title, or look up arXiv and alphaXiv preprints. Use a DOI or arXiv identifier to resolve an exact work where supported. Gather abstracts, bibliographic details, references, or accessible source links for a review.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

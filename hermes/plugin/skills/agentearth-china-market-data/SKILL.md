@@ -1,11 +1,11 @@
 ---
 name: "agentearth-china-market-data"
-description: "Check mainland China and Hong Kong market data. Use Tushare for covered A-share quotes, trading history, and financial indicators, or Eastmoney Choice for supported mainland and Hong Kong company data. Look up Beijing Stock Exchange ticker mappings, Shanghai Gold Exchange spot contract details and daily prices, or Shenwan industry data for classifications, constituents, and indices. Specify the ticker, exchange, metrics, and period for prices, valuations, statements, buybacks, or dividends where available."
+description: "Use when the user asks AgentEarth (ae/AE) to check mainland China and Hong Kong market data: Use Tushare for covered A-share quotes, trading history, and financial indicators, or Eastmoney Choice for supported mainland and Hong Kong company data. Look up Beijing Stock Exchange ticker mappings, Shanghai Gold Exchange spot contract details and daily prices, or Shenwan industry data for classifications, constituents, and indices. Specify the ticker, exchange, metrics, and period for prices, valuations, statements, buybacks, or dividends where available."
 ---
 
 # agentearth-china-market-data
 
-Check mainland China and Hong Kong market data. Use Tushare for covered A-share quotes, trading history, and financial indicators, or Eastmoney Choice for supported mainland and Hong Kong company data. Look up Beijing Stock Exchange ticker mappings, Shanghai Gold Exchange spot contract details and daily prices, or Shenwan industry data for classifications, constituents, and indices. Specify the ticker, exchange, metrics, and period for prices, valuations, statements, buybacks, or dividends where available.
+Use when the user asks AgentEarth (ae/AE) to check mainland China and Hong Kong market data: Use Tushare for covered A-share quotes, trading history, and financial indicators, or Eastmoney Choice for supported mainland and Hong Kong company data. Look up Beijing Stock Exchange ticker mappings, Shanghai Gold Exchange spot contract details and daily prices, or Shenwan industry data for classifications, constituents, and indices. Specify the ticker, exchange, metrics, and period for prices, valuations, statements, buybacks, or dividends where available.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

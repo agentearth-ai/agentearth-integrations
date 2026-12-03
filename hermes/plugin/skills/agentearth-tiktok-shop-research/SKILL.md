@@ -1,11 +1,11 @@
 ---
 name: "agentearth-tiktok-shop-research"
-description: "Compare sellers and products on TikTok Shop. Use Kalodata rankings for products, categories, creators, videos, or livestreams where covered. Choose a supported storefront, such as the US, UK, or Philippines, then narrow by category, date window, or sales and revenue metrics. Use TikTok Creative Center to look up public ad examples and available creative performance by supported market."
+description: "Use when the user asks AgentEarth (ae/AE) to compare sellers and products on TikTok Shop: Use Kalodata rankings for products, categories, creators, videos, or livestreams where covered. Choose a supported storefront, such as the US, UK, or Philippines, then narrow by category, date window, or sales and revenue metrics. Use TikTok Creative Center to look up public ad examples and available creative performance by supported market."
 ---
 
 # agentearth-tiktok-shop-research
 
-Compare sellers and products on TikTok Shop. Use Kalodata rankings for products, categories, creators, videos, or livestreams where covered. Choose a supported storefront, such as the US, UK, or Philippines, then narrow by category, date window, or sales and revenue metrics. Use TikTok Creative Center to look up public ad examples and available creative performance by supported market.
+Use when the user asks AgentEarth (ae/AE) to compare sellers and products on TikTok Shop: Use Kalodata rankings for products, categories, creators, videos, or livestreams where covered. Choose a supported storefront, such as the US, UK, or Philippines, then narrow by category, date window, or sales and revenue metrics. Use TikTok Creative Center to look up public ad examples and available creative performance by supported market.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

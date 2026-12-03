@@ -1,11 +1,11 @@
 ---
 name: "agentearth-creator-research"
-description: "Research a creator's public profile and posts. Start with TikTok, YouTube, or Instagram for a bio, recent work, and available public metrics. Use the public identifier or link supported by LinkedIn, Facebook, Threads, X, or Reddit to check known profiles or post histories. For creators in mainland China, check Douyin Xingtu, RedNote Pugongying, or Bilibili Huahuo profiles, find WeChat Official Accounts or Channels creators in Tencent HuXuan, and look up trending courses in Douyin Creator Center. For public work outside those directories, check Douyin, Bilibili, Kuaishou, or RedNote where supported."
+description: "Use when the user asks AgentEarth (ae/AE) to research a creator's public profile and posts: Start with TikTok, YouTube, or Instagram for a bio, recent work, and available public metrics. Use the public identifier or link supported by LinkedIn, Facebook, Threads, X, or Reddit to check known profiles or post histories. For creators in mainland China, check Douyin Xingtu, RedNote Pugongying, or Bilibili Huahuo profiles, find WeChat Official Accounts or Channels creators in Tencent HuXuan, and look up trending courses in Douyin Creator Center. For public work outside those directories, check Douyin, Bilibili, Kuaishou, or RedNote where supported."
 ---
 
 # agentearth-creator-research
 
-Research a creator's public profile and posts. Start with TikTok, YouTube, or Instagram for a bio, recent work, and available public metrics. Use the public identifier or link supported by LinkedIn, Facebook, Threads, X, or Reddit to check known profiles or post histories. For creators in mainland China, check Douyin Xingtu, RedNote Pugongying, or Bilibili Huahuo profiles, find WeChat Official Accounts or Channels creators in Tencent HuXuan, and look up trending courses in Douyin Creator Center. For public work outside those directories, check Douyin, Bilibili, Kuaishou, or RedNote where supported.
+Use when the user asks AgentEarth (ae/AE) to research a creator's public profile and posts: Start with TikTok, YouTube, or Instagram for a bio, recent work, and available public metrics. Use the public identifier or link supported by LinkedIn, Facebook, Threads, X, or Reddit to check known profiles or post histories. For creators in mainland China, check Douyin Xingtu, RedNote Pugongying, or Bilibili Huahuo profiles, find WeChat Official Accounts or Channels creators in Tencent HuXuan, and look up trending courses in Douyin Creator Center. For public work outside those directories, check Douyin, Bilibili, Kuaishou, or RedNote where supported.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

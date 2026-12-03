@@ -1,11 +1,11 @@
 ---
 name: "agentearth-document-processing"
-description: "Read, extract, or combine document content. Pull text or structured fields from accessible PDFs, convert a supported webpage or file to PDF, or combine several PDFs into one. Use Moondream to describe an image or answer a question about a picture from an accessible link. Provide the file or link and specify the pages, fields, or output you need."
+description: "Use when the user asks AgentEarth (ae/AE) to read, extract, or combine document content: Pull text or structured fields from accessible PDFs, convert a supported webpage or file to PDF, or combine several PDFs into one. Use Moondream to describe an image or answer a question about a picture from an accessible link. Provide the file or link and specify the pages, fields, or output you need."
 ---
 
 # agentearth-document-processing
 
-Read, extract, or combine document content. Pull text or structured fields from accessible PDFs, convert a supported webpage or file to PDF, or combine several PDFs into one. Use Moondream to describe an image or answer a question about a picture from an accessible link. Provide the file or link and specify the pages, fields, or output you need.
+Use when the user asks AgentEarth (ae/AE) to read, extract, or combine document content: Pull text or structured fields from accessible PDFs, convert a supported webpage or file to PDF, or combine several PDFs into one. Use Moondream to describe an image or answer a question about a picture from an accessible link. Provide the file or link and specify the pages, fields, or output you need.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

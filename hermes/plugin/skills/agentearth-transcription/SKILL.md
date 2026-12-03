@@ -1,11 +1,11 @@
 ---
 name: "agentearth-transcription"
-description: "Transcribe speech from an audio or video recording. Use Whisper, ElevenLabs Scribe, or Deepgram for text, timestamps, and speaker labels where available. Retrieve a transcript from a supported public YouTube, TikTok, or Bilibili link, or supply an accessible recording. Use Deepgram Read on an existing transcript to extract topics, sentiment, or a summary where supported."
+description: "Use when the user asks AgentEarth (ae/AE) to transcribe speech from an audio or video recording: Use Whisper, ElevenLabs Scribe, or Deepgram for text, timestamps, and speaker labels where available. Retrieve a transcript from a supported public YouTube, TikTok, or Bilibili link, or supply an accessible recording. Use Deepgram Read on an existing transcript to extract topics, sentiment, or a summary where supported."
 ---
 
 # agentearth-transcription
 
-Transcribe speech from an audio or video recording. Use Whisper, ElevenLabs Scribe, or Deepgram for text, timestamps, and speaker labels where available. Retrieve a transcript from a supported public YouTube, TikTok, or Bilibili link, or supply an accessible recording. Use Deepgram Read on an existing transcript to extract topics, sentiment, or a summary where supported.
+Use when the user asks AgentEarth (ae/AE) to transcribe speech from an audio or video recording: Use Whisper, ElevenLabs Scribe, or Deepgram for text, timestamps, and speaker labels where available. Retrieve a transcript from a supported public YouTube, TikTok, or Bilibili link, or supply an accessible recording. Use Deepgram Read on an existing transcript to extract topics, sentiment, or a summary where supported.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

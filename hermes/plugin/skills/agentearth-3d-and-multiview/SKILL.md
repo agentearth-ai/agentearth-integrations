@@ -1,11 +1,11 @@
 ---
 name: "agentearth-3d-and-multiview"
-description: "Create alternate views or a 3D asset from an image. Use FLUX or Qwen Image to render a new camera angle. Use Trellis or ReconViaGen to produce a textured GLB, or Patina to create PBR material maps for an asset workflow. Provide a clear reference and say whether you need another image, a mesh, or material maps."
+description: "Use when the user asks AgentEarth (ae/AE) to create alternate views or a 3D asset from an image: Use FLUX or Qwen Image to render a new camera angle. Use Trellis or ReconViaGen to produce a textured GLB, or Patina to create PBR material maps for an asset workflow. Provide a clear reference and say whether you need another image, a mesh, or material maps."
 ---
 
 # agentearth-3d-and-multiview
 
-Create alternate views or a 3D asset from an image. Use FLUX or Qwen Image to render a new camera angle. Use Trellis or ReconViaGen to produce a textured GLB, or Patina to create PBR material maps for an asset workflow. Provide a clear reference and say whether you need another image, a mesh, or material maps.
+Use when the user asks AgentEarth (ae/AE) to create alternate views or a 3D asset from an image: Use FLUX or Qwen Image to render a new camera angle. Use Trellis or ReconViaGen to produce a textured GLB, or Patina to create PBR material maps for an asset workflow. Provide a clear reference and say whether you need another image, a mesh, or material maps.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

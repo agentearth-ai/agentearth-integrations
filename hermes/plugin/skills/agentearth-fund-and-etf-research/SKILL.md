@@ -1,11 +1,11 @@
 ---
 name: "agentearth-fund-and-etf-research"
-description: "Research mutual funds and ETFs by name or ticker. Compare holdings, sector and country weights, or other available fund data for supported US listings. Search Chinese public funds in Tushare by code, manager, or status, or check covered fund NAV and portfolio data in Eastmoney Choice. Specify the listing market when a name or ticker could refer to more than one fund."
+description: "Use when the user asks AgentEarth (ae/AE) to research mutual funds and ETFs by name or ticker: Compare holdings, sector and country weights, or other available fund data for supported US listings. Search Chinese public funds in Tushare by code, manager, or status, or check covered fund NAV and portfolio data in Eastmoney Choice. Specify the listing market when a name or ticker could refer to more than one fund."
 ---
 
 # agentearth-fund-and-etf-research
 
-Research mutual funds and ETFs by name or ticker. Compare holdings, sector and country weights, or other available fund data for supported US listings. Search Chinese public funds in Tushare by code, manager, or status, or check covered fund NAV and portfolio data in Eastmoney Choice. Specify the listing market when a name or ticker could refer to more than one fund.
+Use when the user asks AgentEarth (ae/AE) to research mutual funds and ETFs by name or ticker: Compare holdings, sector and country weights, or other available fund data for supported US listings. Search Chinese public funds in Tushare by code, manager, or status, or check covered fund NAV and portfolio data in Eastmoney Choice. Specify the listing market when a name or ticker could refer to more than one fund.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

@@ -1,11 +1,11 @@
 ---
 name: "agentearth-video-generation"
-description: "Generate a video or animate an image. Choose Veo, Kling, Seedance, PixVerse, Vidu, Pika, MiniMax Hailuo, LTX, Hunyuan Video, Wan, or Muse to create clips. Match the input to the model, such as text, an image, or opening and closing keyframes. Describe the scene, motion, and camera, or choose the length or aspect ratio where supported. Use LivePortrait to animate a portrait with reference movement, MagiHuman for a reference-led character video, or LatentSync to match lip movement to audio. For existing clips, use VEED for background removal or SeedVR, FlashVSR, or Crystal Upscaler for upscaling."
+description: "Use when the user asks AgentEarth (ae/AE) to generate a video or animate an image: Choose Veo, Kling, Seedance, PixVerse, Vidu, Pika, MiniMax Hailuo, LTX, Hunyuan Video, Wan, or Muse to create clips. Match the input to the model, such as text, an image, or opening and closing keyframes. Describe the scene, motion, and camera, or choose the length or aspect ratio where supported. Use LivePortrait to animate a portrait with reference movement, MagiHuman for a reference-led character video, or LatentSync to match lip movement to audio. For existing clips, use VEED for background removal or SeedVR, FlashVSR, or Crystal Upscaler for upscaling."
 ---
 
 # agentearth-video-generation
 
-Generate a video or animate an image. Choose Veo, Kling, Seedance, PixVerse, Vidu, Pika, MiniMax Hailuo, LTX, Hunyuan Video, Wan, or Muse to create clips. Match the input to the model, such as text, an image, or opening and closing keyframes. Describe the scene, motion, and camera, or choose the length or aspect ratio where supported. Use LivePortrait to animate a portrait with reference movement, MagiHuman for a reference-led character video, or LatentSync to match lip movement to audio. For existing clips, use VEED for background removal or SeedVR, FlashVSR, or Crystal Upscaler for upscaling.
+Use when the user asks AgentEarth (ae/AE) to generate a video or animate an image: Choose Veo, Kling, Seedance, PixVerse, Vidu, Pika, MiniMax Hailuo, LTX, Hunyuan Video, Wan, or Muse to create clips. Match the input to the model, such as text, an image, or opening and closing keyframes. Describe the scene, motion, and camera, or choose the length or aspect ratio where supported. Use LivePortrait to animate a portrait with reference movement, MagiHuman for a reference-led character video, or LatentSync to match lip movement to audio. For existing clips, use VEED for background removal or SeedVR, FlashVSR, or Crystal Upscaler for upscaling.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

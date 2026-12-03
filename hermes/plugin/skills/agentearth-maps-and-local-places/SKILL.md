@@ -1,11 +1,11 @@
 ---
 name: "agentearth-maps-and-local-places"
-description: "Find places, addresses, and routes on a map. Use Google Maps business listings for available opening hours, ratings, and reviews, or Mapbox for geocoding and supported routes. Use Amap for covered mainland China routes, public transit, and traffic, or Tencent Maps for available local place information. Use Ctrip for covered attraction hours, ticket prices, and suggested visit times in China. Give a city or country for ambiguous locations and specify the travel mode for directions."
+description: "Use when the user asks AgentEarth (ae/AE) to find places, addresses, and routes on a map: Use Google Maps business listings for available opening hours, ratings, and reviews, or Mapbox for geocoding and supported routes. Use Amap for covered mainland China routes, public transit, and traffic, or Tencent Maps for available local place information. Use Ctrip for covered attraction hours, ticket prices, and suggested visit times in China. Give a city or country for ambiguous locations and specify the travel mode for directions."
 ---
 
 # agentearth-maps-and-local-places
 
-Find places, addresses, and routes on a map. Use Google Maps business listings for available opening hours, ratings, and reviews, or Mapbox for geocoding and supported routes. Use Amap for covered mainland China routes, public transit, and traffic, or Tencent Maps for available local place information. Use Ctrip for covered attraction hours, ticket prices, and suggested visit times in China. Give a city or country for ambiguous locations and specify the travel mode for directions.
+Use when the user asks AgentEarth (ae/AE) to find places, addresses, and routes on a map: Use Google Maps business listings for available opening hours, ratings, and reviews, or Mapbox for geocoding and supported routes. Use Amap for covered mainland China routes, public transit, and traffic, or Tencent Maps for available local place information. Use Ctrip for covered attraction hours, ticket prices, and suggested visit times in China. Give a city or country for ambiguous locations and specify the travel mode for directions.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

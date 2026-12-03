@@ -1,11 +1,11 @@
 ---
 name: "agentearth-crypto-market-data"
-description: "Check cryptocurrency prices and market history. Use CoinGecko to look up a coin by ID, compare market caps or trading volume, or chart historical prices for an available period. Check GeckoTerminal for recently updated token listings and metadata. Specify the quote currency and clearly identify the token when symbols are shared."
+description: "Use when the user asks AgentEarth (ae/AE) to check cryptocurrency prices and market history: Use CoinGecko to look up a coin by ID, compare market caps or trading volume, or chart historical prices for an available period. Check GeckoTerminal for recently updated token listings and metadata. Specify the quote currency and clearly identify the token when symbols are shared."
 ---
 
 # agentearth-crypto-market-data
 
-Check cryptocurrency prices and market history. Use CoinGecko to look up a coin by ID, compare market caps or trading volume, or chart historical prices for an available period. Check GeckoTerminal for recently updated token listings and metadata. Specify the quote currency and clearly identify the token when symbols are shared.
+Use when the user asks AgentEarth (ae/AE) to check cryptocurrency prices and market history: Use CoinGecko to look up a coin by ID, compare market caps or trading volume, or chart historical prices for an available period. Check GeckoTerminal for recently updated token listings and metadata. Specify the quote currency and clearly identify the token when symbols are shared.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

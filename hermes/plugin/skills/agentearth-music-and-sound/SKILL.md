@@ -1,11 +1,11 @@
 ---
 name: "agentearth-music-and-sound"
-description: "Create music, sound effects, or a soundtrack. Use Lyria, ElevenLabs Music, CassetteAI, or ACE-Step for suitable instrumental or song-generation requests. Create effects with ElevenLabs, or use MMAudio to generate audio for a supplied video. Use Demucs to separate stems from existing audio. Describe the mood, style, instruments, duration, or scene cues where supported."
+description: "Use when the user asks AgentEarth (ae/AE) to create music, sound effects, or a soundtrack: Use Lyria, ElevenLabs Music, CassetteAI, or ACE-Step for suitable instrumental or song-generation requests. Create effects with ElevenLabs, or use MMAudio to generate audio for a supplied video. Use Demucs to separate stems from existing audio. Describe the mood, style, instruments, duration, or scene cues where supported."
 ---
 
 # agentearth-music-and-sound
 
-Create music, sound effects, or a soundtrack. Use Lyria, ElevenLabs Music, CassetteAI, or ACE-Step for suitable instrumental or song-generation requests. Create effects with ElevenLabs, or use MMAudio to generate audio for a supplied video. Use Demucs to separate stems from existing audio. Describe the mood, style, instruments, duration, or scene cues where supported.
+Use when the user asks AgentEarth (ae/AE) to create music, sound effects, or a soundtrack: Use Lyria, ElevenLabs Music, CassetteAI, or ACE-Step for suitable instrumental or song-generation requests. Create effects with ElevenLabs, or use MMAudio to generate audio for a supplied video. Use Demucs to separate stems from existing audio. Describe the mood, style, instruments, duration, or scene cues where supported.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

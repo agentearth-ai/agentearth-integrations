@@ -1,11 +1,11 @@
 ---
 name: "agentearth-china-company-research"
-description: "Verify a mainland Chinese company and its ownership. Use Qichacha or Tianyancha to identify a business by legal name or unified social credit code, then review available registration details, shareholders, subsidiaries, or beneficial ownership records. Check WeChat Mini Programs linked to a known company in the available records. Add the registered city or a precise ID to distinguish similar company names."
+description: "Use when the user asks AgentEarth (ae/AE) to verify a mainland Chinese company and its ownership: Use Qichacha or Tianyancha to identify a business by legal name or unified social credit code, then review available registration details, shareholders, subsidiaries, or beneficial ownership records. Check WeChat Mini Programs linked to a known company in the available records. Add the registered city or a precise ID to distinguish similar company names."
 ---
 
 # agentearth-china-company-research
 
-Verify a mainland Chinese company and its ownership. Use Qichacha or Tianyancha to identify a business by legal name or unified social credit code, then review available registration details, shareholders, subsidiaries, or beneficial ownership records. Check WeChat Mini Programs linked to a known company in the available records. Add the registered city or a precise ID to distinguish similar company names.
+Use when the user asks AgentEarth (ae/AE) to verify a mainland Chinese company and its ownership: Use Qichacha or Tianyancha to identify a business by legal name or unified social credit code, then review available registration details, shareholders, subsidiaries, or beneficial ownership records. Check WeChat Mini Programs linked to a known company in the available records. Add the registered city or a precise ID to distinguish similar company names.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.

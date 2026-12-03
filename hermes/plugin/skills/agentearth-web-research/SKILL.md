@@ -1,11 +1,11 @@
 ---
 name: "agentearth-web-research"
-description: "Find and cite public web pages and recent news. Search Google, Bing, Yahoo Search, Brave Search, Perplexity, or You.com for public results, with country, language, and date filters where available. Look up headlines on Google News, photos and thumbnails on Google Images, and mainland Chinese news on Toutiao or dated CCTV Xinwen Lianbo transcripts. Use Exa for web search or fetch a named page, and Jina AI Reader to extract text from an accessible URL. Compare independent sources before citing a claim."
+description: "Use when the user asks AgentEarth (ae/AE) to find and cite public web pages and recent news: Search Google, Bing, Yahoo Search, Brave Search, Perplexity, or You.com for public results, with country, language, and date filters where available. Look up headlines on Google News, photos and thumbnails on Google Images, and mainland Chinese news on Toutiao or dated CCTV Xinwen Lianbo transcripts. Use Exa for web search or fetch a named page, and Jina AI Reader to extract text from an accessible URL. Compare independent sources before citing a claim."
 ---
 
 # agentearth-web-research
 
-Find and cite public web pages and recent news. Search Google, Bing, Yahoo Search, Brave Search, Perplexity, or You.com for public results, with country, language, and date filters where available. Look up headlines on Google News, photos and thumbnails on Google Images, and mainland Chinese news on Toutiao or dated CCTV Xinwen Lianbo transcripts. Use Exa for web search or fetch a named page, and Jina AI Reader to extract text from an accessible URL. Compare independent sources before citing a claim.
+Use when the user asks AgentEarth (ae/AE) to find and cite public web pages and recent news: Search Google, Bing, Yahoo Search, Brave Search, Perplexity, or You.com for public results, with country, language, and date filters where available. Look up headlines on Google News, photos and thumbnails on Google Images, and mainland Chinese news on Toutiao or dated CCTV Xinwen Lianbo transcripts. Use Exa for web search or fetch a named page, and Jina AI Reader to extract text from an accessible URL. Compare independent sources before citing a claim.
 
 Call the tools listed below from the connected `agentearth-plugin` MCP server.
 Use the tool names exposed by Hermes for that server.
