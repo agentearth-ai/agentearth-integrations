@@ -138,20 +138,26 @@ do use `error_no == 0` as their own success signal.
 
 ## Credentials
 
-If the AgentEarth MCP tools are unavailable, ask the user to connect in a
-terminal for the same Hermes profile:
+If the AgentEarth MCP tools are unavailable, ask the user to complete OAuth sign-in
+in the same Hermes profile:
+
+- **Hermes Desktop (`v1.0.0+`)**: Open **Connections**, click **Manage** on
+  **Agentearth Plugin**, open the **`...`** menu in the top-right corner, and
+  choose **Reconnect** — then approve access in the browser without leaving the
+  **Connections** page.
+- **Terminal**: Run:
 
 ```bash
 hermes mcp add agentearth-plugin --url https://agentearth.ai/mcp-server/r/FbtaiJMv --auth oauth
 ```
 
-Hermes opens the browser for AgentEarth sign-in and manages the tokens. Because
-`hermes mcp add` writes a same-named `mcp_servers.agentearth-plugin` entry in your
-profile's `config.yaml` that replaces the package's entry, add `trust: untrusted`
-under `mcp_servers.agentearth-plugin` in `config.yaml` after signing in. Use
-`hermes mcp login agentearth-plugin` to sign in again after setup. Start a new chat
-if needed so Hermes can discover the connected server's tools. Never ask the user to
-paste credentials in chat.
+Hermes opens the browser for AgentEarth sign-in, manages OAuth tokens, and preserves
+the package's `trust: untrusted` setting automatically on Hermes `v1.0.0+`. On Hermes
+`v0.23.6` and earlier, add `trust: untrusted` under `mcp_servers.agentearth-plugin` in
+`config.yaml` after running `hermes mcp add`. Use **Reconnect** in Desktop or
+`hermes mcp login agentearth-plugin` to sign in again, and start a new chat if needed
+so Hermes discovers the connected server's tools. Never ask the user to paste
+credentials in chat.
 
 ## Incorrect Flow
 
