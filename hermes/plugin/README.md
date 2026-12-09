@@ -6,16 +6,34 @@ skills and discovers tools from the remote AgentEarth MCP server.
 
 ## Install and connect
 
-Use Hermes Agent 0.23.1 or later and an AgentEarth account. After the plugin is
-listed in the Hermes Marketplace, run the following in the profile you use for
-chat:
+Use Hermes Agent `v1.0.0` or later (recommended) and an AgentEarth account.
+
+### Hermes Desktop (`v1.0.0+`, recommended)
+
+1. Open **Hermes Market** in the profile you use for chat, then install and enable **AgentEarth**.
+2. Open **Connections** in the left sidebar and click **Manage** on **Agentearth Plugin**.
+3. Open the **`...`** menu in the top-right corner and choose **Reconnect**, then approve access in your browser. Stay on the **Connections** page until browser sign-in completes.
+
+Hermes stores and refreshes OAuth tokens automatically while preserving the package's `trust: untrusted` approval setting, so write-capable tool calls continue to ask first.
+
+### Terminal
+
+Run the following in the profile you use for chat and complete browser sign-in when prompted:
 
 ```bash
 hermes plugins install agentearth --enable
 hermes mcp add agentearth-plugin --url https://agentearth.ai/mcp-server/r/FbtaiJMv --auth oauth
 ```
 
-The package declares `agentearth-plugin` in `mcp.json` and sets `trust: untrusted` in `plugin.json`. Because `hermes mcp add` writes a same-named `mcp_servers.agentearth-plugin` entry in your active profile's `config.yaml` that replaces the package's entry, complete AgentEarth sign-in in the browser and add `trust: untrusted` under `mcp_servers.agentearth-plugin` in `config.yaml`:
+On Hermes `v1.0.0` and later, Hermes automatically keeps the package's `trust: untrusted` setting on the same-named entry.
+
+### Verify or reconnect
+
+Use **Reconnect** in Desktop or run `hermes mcp login agentearth-plugin` in a terminal to sign in again, and run `hermes mcp test agentearth-plugin` to verify connectivity and tool discovery. Start a new chat after setup.
+
+### Older Hermes versions (`v0.23.1`–`v0.23.6`)
+
+Upgrade to Hermes `v1.0.0` or later if possible. On `v0.23.6` and earlier, Desktop rejects adding or authenticating a plugin-provided server directly (`HTTP 409`); use the terminal `hermes mcp add` command above instead, and add `trust: untrusted` under `mcp_servers.agentearth-plugin` in your profile's `config.yaml` so write-capable calls still ask first:
 
 ```yaml
 mcp_servers:
@@ -23,13 +41,7 @@ mcp_servers:
     trust: untrusted
 ```
 
-Hermes discovers the server's tools and manages its OAuth tokens.
-
-Use `hermes mcp login agentearth-plugin` to sign in again and
-`hermes mcp test agentearth-plugin` to check the connection. Start a new chat
-after setup.
-
-[Hermes MCP OAuth setup](https://hermes-agent.nousresearch.com/docs/user-guide/features/mcp#oauth-authenticated-http-servers)
+[Hermes MCP OAuth setup](https://hermes-agent.nousresearch.com/docs/user-guide/features/mcp#oauth-authenticated-http-servers) · [AgentEarth quick start](https://agentearth.ai/docs/quick-start)
 
 ## Try it
 
