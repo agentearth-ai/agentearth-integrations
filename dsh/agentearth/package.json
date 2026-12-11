@@ -1,0 +1,82 @@
+{
+  "name": "@agentearth.ai/dsh-plugin",
+  "version": "1.0.0",
+  "description": "The all-in-one toolkit with 2,800+ tools: AI image and video generation, e-commerce analytics, social media insights, and stock & financial data, all unlocked with one sign-up.",
+  "keywords": [
+    "ecommerce",
+    "product-research",
+    "ai-image",
+    "ai-video",
+    "social-media",
+    "finance",
+    "stock-data",
+    "web-search",
+    "academic-papers",
+    "audio-generation"
+  ],
+  "license": "MIT",
+  "author": "AgentEarth",
+  "type": "module",
+  "main": "./lib/index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/",
+    "skills/",
+    "locale/",
+    "docs/",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agentearth-ai/agentearth-integrations.git",
+    "directory": "dsh/agentearth"
+  },
+  "homepage": "https://github.com/agentearth-ai/agentearth-integrations/tree/main/dsh/agentearth#readme",
+  "bugs": {
+    "url": "https://github.com/agentearth-ai/agentearth-integrations/issues"
+  },
+  "scripts": {
+    "test": "node --check lib/index.js && node --check lib/mcp-fallback.js && node --check lib/skills.js && node --check lib/locales.js && node --check lib/client.js"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    },
+    "catalog": {
+      "category": "tool",
+      "summary": {
+        "en": "The all-in-one toolkit with 2,800+ tools: AI image and video generation, e-commerce analytics, social media insights, and stock & financial data, all unlocked with one sign-up.",
+        "zh": "2800+ 工具一站调用：AI 生图生视频、电商选品分析、社媒内容与舆情、股票金融数据，注册一次全打通。"
+      },
+      "capabilities": [
+        "mcp",
+        "oauth",
+        "skills"
+      ]
+    }
+  }
+}
