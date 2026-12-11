@@ -7,6 +7,7 @@ Connectors, skills, and plugins for connecting AI agents to AgentEarth.
 - [Hermes](hermes/README.md) · AgentEarth MCP over OAuth and 31 bundled skills.
 - [Cursor](cursor/README.md) · AgentEarth MCP over OAuth and 31 bundled skills.
 - [Grok Bot](grok-bot/README.md) · AgentEarth MCP over OAuth and 31 bundled skills.
+- [DeepSeek Harness](dsh/agentearth/README.md) · AgentEarth MCP (OAuth on DSH 0.2.3+, API key on DSH 0.2.2) and 50 bundled skills.
 
 ## Repository layout
 

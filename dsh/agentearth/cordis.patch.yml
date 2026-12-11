@@ -1,0 +1,3 @@
+- insert:
+    - id: agentearth
+      name: "@agentearth.ai/dsh-plugin"
