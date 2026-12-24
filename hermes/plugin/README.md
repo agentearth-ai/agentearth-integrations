@@ -1,6 +1,6 @@
 # AgentEarth for Hermes
 
-AgentEarth adds 50 English-language skills for web research, e-commerce, social
+AgentEarth adds 63 English-language skills for web research, e-commerce, social
 data, financial research, media creation, and related workflows. Hermes loads the bundled
 skills and discovers tools from the remote AgentEarth MCP server.
 

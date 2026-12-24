@@ -1,6 +1,6 @@
 # AgentEarth for Hermes
 
-The [AgentEarth plugin](plugin/) bundles 50 English-language skills and connects Hermes to the hosted AgentEarth MCP server.
+The [AgentEarth plugin](plugin/) bundles 63 English-language skills and connects Hermes to the hosted AgentEarth MCP server.
 
 See the [plugin README](plugin/README.md) for installation, browser OAuth setup, example requests, and how data and credits are handled.
 
