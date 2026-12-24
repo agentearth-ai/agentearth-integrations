@@ -1,0 +1,53 @@
+{
+  "name": "agentearth",
+  "version": "1.2.0",
+  "description": "The all-in-one toolkit. Access 2,800+ tools for AI image and video generation, e-commerce analytics, social media research, financial data, and web search. One sign-in, no API keys required.",
+  "author": {
+    "name": "AgentEarth",
+    "email": "contact@agentearth.ai",
+    "url": "https://agentearth.ai/"
+  },
+  "homepage": "https://agentearth.ai/",
+  "repository": "https://github.com/agentearth-ai/agentearth-integrations",
+  "license": "MIT",
+  "keywords": [
+    "agentearth",
+    "mcp",
+    "ai-media",
+    "research",
+    "ecommerce",
+    "social-media",
+    "finance",
+    "seo",
+    "image-generation",
+    "video-generation"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "AgentEarth",
+    "shortDescription": "The all-in-one toolkit. Access 2,800+ tools with one sign-in.",
+    "longDescription": "The all-in-one toolkit. Access 2,800+ tools for AI image and video generation, e-commerce analytics, social media research, financial data, and web search. One sign-in, no API keys required.",
+    "developerName": "AgentEarth",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon.png",
+    "websiteURL": "https://agentearth.ai/",
+    "supportURL": "https://agentearth.ai/en/support.html",
+    "privacyPolicyURL": "https://agentearth.ai/en/privacy.html",
+    "termsOfServiceURL": "https://agentearth.ai/en/terms.html",
+    "defaultPrompt": [
+      "Use ae to check my AgentEarth credit balance and recent usage.",
+      "Use ae to find today's trending TikTok videos with links and analyze why they perform.",
+      "Use ae to generate a product hero poster with GPT Image 2.6."
+    ],
+    "brandColor": "#2563EB",
+    "screenshots": []
+  }
+}

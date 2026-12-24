@@ -1,6 +1,6 @@
 # AgentEarth for Hermes
 
-AgentEarth adds 31 English-language skills for web research, e-commerce, social
+AgentEarth adds 63 English-language skills for web research, e-commerce, social
 data, financial research, media creation, and related workflows. Hermes loads the bundled
 skills and discovers tools from the remote AgentEarth MCP server.
 
@@ -56,7 +56,7 @@ load `agentearth:agentearth` and try one of these requests.
   `GetUsageRecords` with `type: funds`, `view: records`, and `range: 7d`.
 
 The remote MCP server provides `GetAccountOverview`,
-`GetUsageRecords`, `RecommendTools`, `ListTools`, `GetToolDetail`, and
+`GetUsageRecords`, `SendMessage`, `ReadMessages`, `RecommendTools`, `ListTools`, `GetToolDetail`, and
 `ExecuteTool`. Tool availability, schemas, and prices can change.
 
 ## Data, credentials, and credits

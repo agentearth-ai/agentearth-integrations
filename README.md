@@ -4,9 +4,19 @@ Connectors, skills, and plugins for connecting AI agents to AgentEarth.
 
 ## Install an integration
 
-- [Hermes](hermes/README.md) · AgentEarth MCP over OAuth and 31 bundled skills.
-- [Cursor](cursor/README.md) · AgentEarth MCP over OAuth and 31 bundled skills.
-- [Grok Bot](grok-bot/README.md) · AgentEarth MCP over OAuth and 31 bundled skills.
+For guided installation, open the guide for your client and give its URL to your agent. Keep OAuth in the browser.
+
+[Codex](install/codex.md) · [Claude Code](install/claude.md) · [OpenClaw](install/openclaw.md) · [Antigravity](install/antigravity.md) · [Cursor](install/cursor.md) · [Grok Bot](install/grok-bot.md) · [DeepSeek Harness](install/dsh.md)
+
+## Packages
+
+- [Codex](codex/plugin/) · AgentEarth MCP over OAuth and 63 bundled skills.
+- [Claude Code](claude/plugin/) · AgentEarth MCP over OAuth and 63 bundled skills.
+- [Antigravity](antigravity/plugin/) · AgentEarth MCP over OAuth and 63 bundled skills.
+- [OpenClaw](openclaw/plugin/) · AgentEarth MCP over OAuth and 63 bundled skills.
+- [Hermes](hermes/README.md) · AgentEarth MCP over OAuth and 63 bundled skills.
+- [Cursor](cursor/README.md) · AgentEarth MCP over OAuth and 63 bundled skills.
+- [Grok Bot](grok-bot/README.md) · AgentEarth MCP over OAuth and 63 bundled skills.
 - [DeepSeek Harness](dsh/agentearth/README.md) · AgentEarth MCP (OAuth on DSH 0.2.3+, API key on DSH 0.2.2) and 50 bundled skills.
 
 ## Repository layout
@@ -56,6 +66,6 @@ Keep bundled skills inside the package that installs them, as in `hermes/plugin/
    git switch -c add-hermes-plugin
    ```
 
-2. Copy the contents of `Skills/hermes/plugin/` from AgentEarth-ClientApps into `hermes/plugin/`. Include `plugin.json`, `mcp.json`, the plugin README, and all 31 bundled skills. Link to the package from `hermes/README.md`.
+2. Copy the contents of `Skills/hermes/plugin/` from AgentEarth-ClientApps into `hermes/plugin/`. Include `plugin.json`, `mcp.json`, the plugin README, and all 63 bundled skills. Link to the package from `hermes/README.md`.
 3. Run `hermes plugins validate hermes/plugin --install-deps` and open a pull request to `main` in this repository.
 4. After that PR merges, open a separate PR to `NousResearch/hermes-agent` that adds `plugin-catalog/agentearth.yaml`. Set `repo` to this public repository, `subdir` to `hermes/plugin`, and `sha` to the full 40-character commit that contains the reviewed package. See the [Hermes catalog submission guide](https://hermes-agent.nousresearch.com/docs/developer-guide/plugins/catalog-submission).

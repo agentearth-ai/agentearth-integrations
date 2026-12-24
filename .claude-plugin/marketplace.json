@@ -1,0 +1,19 @@
+{
+  "name": "agentearth",
+  "owner": {
+    "name": "AgentEarth",
+    "email": "contact@agentearth.ai",
+    "url": "https://agentearth.ai"
+  },
+  "metadata": {
+    "description": "The all-in-one toolkit. Access 2,800+ tools for AI image and video generation, e-commerce analytics, social media research, financial data, and web search. One sign-in, no API keys required."
+  },
+  "plugins": [
+    {
+      "name": "agentearth",
+      "source": "./claude/plugin",
+      "description": "The all-in-one toolkit. Access 2,800+ tools for AI image and video generation, e-commerce analytics, social media research, financial data, and web search. One sign-in, no API keys required.",
+      "category": "integrations"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Install AgentEarth in Antigravity
+
+Respond in the user's language. Check the current profile for an existing installation and MCP connection. Keep an enabled copy and any existing authorization. If a marketplace, server name or modified copy conflicts, stop and explain the conflict. Ask before changing an existing installation. Respect permission prompts.
+
+For a fresh installation, clone [the official AgentEarth repository](https://github.com/agentearth-ai/agentearth-integrations) into a new persistent directory owned by the user. Review the plugin files and the HTTPS connection to `agentearth.ai`. Use only the requested client. Run commands from the repository root.
+
+Use the Antigravity CLI. Check `agy plugin list` first. For a new installation run these commands from the checkout root.
+
+```sh
+agy plugin validate --strict ./antigravity/plugin
+agy plugin install ./antigravity/plugin
+agy plugin list
+```
+
+Open `/plugin`, expand AgentEarth under **Installed**, and select **Sign in**. In the app, use **Plugins → Installed → Authenticate**. If the browser reports an invalid redirect URI, report the authorization failure and leave the installation intact.
+
+Verify the plugin is enabled, check that the general `agentearth` skill and the specialist skills are visible, and check the server's connection status separately. If no server is visible, report it. Let the user complete OAuth in their browser. Never request keys, codes or callback URLs in chat. Do not spend credits to verify installation.
+
+AgentEarth uses prepaid top-up and free credits. Some tools cost zero credits. Paid executions consume credits. AgentEarth receives queries and inputs. A selected provider may receive the inputs needed for its task.
