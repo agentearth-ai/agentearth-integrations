@@ -1,6 +1,6 @@
 # AgentEarth
 
-The all-in-one toolkit. 2700+ Tools, One-Stop Access: AI image & video,
+The all-in-one toolkit. 2,800+ Tools, One-Stop Access: AI image & video,
 e-commerce analytics, social listening, web search & stock/crypto data — one
 sign-in unlocks all, no extra API keys. Create visuals, video & audio with
 Midjourney, Nano Banana, FLUX, Veo, Kling, Seedance & ElevenLabs; research products on

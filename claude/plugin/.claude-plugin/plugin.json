@@ -1,0 +1,15 @@
+{
+  "name": "agentearth",
+  "version": "1.2.0",
+  "description": "The all-in-one toolkit. Access 2,800+ tools for AI image and video generation, e-commerce analytics, social media research, financial data, and web search. One sign-in, no API keys required.",
+  "author": {
+    "name": "AgentEarth",
+    "email": "contact@agentearth.ai",
+    "url": "https://agentearth.ai"
+  },
+  "homepage": "https://agentearth.ai/",
+  "repository": "https://github.com/agentearth-ai/agentearth-integrations",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://agentearth.ai/en/privacy.html"
+}

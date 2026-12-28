@@ -1,13 +1,13 @@
 ---
 name: "agentearth-transcript-subtitles"
-description: "把录音、采访、会议、播客和有声视频转成可检索文字。可用 Whisper、ElevenLabs Scribe 等按模型提供时间戳、说话人或声音事件。也可根据链接或作品 ID 读取 YouTube、TikTok、哔哩哔哩公开字幕，或对可访问的抖音视频音轨转写。适合整理逐字稿、从可访问的视频文件提取画面帧、定位原话和准备字幕素材。"
+description: "覆盖音视频语音转写、字幕提取与专业字幕文件制作。利用 Whisper、ElevenLabs Scribe 等模型将录音、采访、会议、播客与视频转为带时间戳、说话人及声音事件的逐字稿，直接生成标准 SRT、VTT、ASS 时间轴字幕，并支持 YouTube、TikTok、哔哩哔哩字幕读取、抖音音轨转写与视频画面帧提取。"
 version: "1.0.0"
 author: "AgentEarth"
 ---
 
 # agentearth-transcript-subtitles
 
-把录音、采访、会议、播客和有声视频转成可检索文字。可用 Whisper、ElevenLabs Scribe 等按模型提供时间戳、说话人或声音事件。也可根据链接或作品 ID 读取 YouTube、TikTok、哔哩哔哩公开字幕，或对可访问的抖音视频音轨转写。适合整理逐字稿、从可访问的视频文件提取画面帧、定位原话和准备字幕素材。
+覆盖音视频语音转写、字幕提取与专业字幕文件制作。利用 Whisper、ElevenLabs Scribe 等模型将录音、采访、会议、播客与视频转为带时间戳、说话人及声音事件的逐字稿，直接生成标准 SRT、VTT、ASS 时间轴字幕，并支持 YouTube、TikTok、哔哩哔哩字幕读取、抖音音轨转写与视频画面帧提取。
 
 请直接调用下方列出的 MCP 工具，不要自行向任何 HTTP 接口发送请求；身份认证已由连接器处理。
 

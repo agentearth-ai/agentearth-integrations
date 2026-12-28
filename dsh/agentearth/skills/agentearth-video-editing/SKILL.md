@@ -1,13 +1,13 @@
 ---
 name: "agentearth-video-editing"
-description: "裁剪、重拍、改画面或增强已有成片。按起止时间裁剪可访问的 MP4，用 LTX 重拍或替换片段音频，用 PixVerse 更换画面主体，用 VEED 抠像并输出透明素材。可用 SeedVR、FlashVSR 或 Crystal Upscaler 提升低清视频画质，按时间段注明要保留的镜头和原声。"
+description: "一站式完成成片剪辑、画面改写、字幕压制与画质增强。支持 MP4 精准片段裁剪、LTX 镜头重拍与音轨替换、PixVerse 主体更换、VEED 智能抠像输出透明素材，集成语音自动识别加字幕与硬字幕烧录压制，并通过 SeedVR、FlashVSR、Crystal Upscaler 实现低清视频超分增强。"
 version: "1.0.0"
 author: "AgentEarth"
 ---
 
 # agentearth-video-editing
 
-裁剪、重拍、改画面或增强已有成片。按起止时间裁剪可访问的 MP4，用 LTX 重拍或替换片段音频，用 PixVerse 更换画面主体，用 VEED 抠像并输出透明素材。可用 SeedVR、FlashVSR 或 Crystal Upscaler 提升低清视频画质，按时间段注明要保留的镜头和原声。
+一站式完成成片剪辑、画面改写、字幕压制与画质增强。支持 MP4 精准片段裁剪、LTX 镜头重拍与音轨替换、PixVerse 主体更换、VEED 智能抠像输出透明素材，集成语音自动识别加字幕与硬字幕烧录压制，并通过 SeedVR、FlashVSR、Crystal Upscaler 实现低清视频超分增强。
 
 请直接调用下方列出的 MCP 工具，不要自行向任何 HTTP 接口发送请求；身份认证已由连接器处理。
 

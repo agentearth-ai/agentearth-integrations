@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agentearth": {
+      "type": "http",
+      "url": "https://agentearth.ai/mcp-server/r/42YC9EKC"
+    }
+  }
+}

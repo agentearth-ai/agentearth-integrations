@@ -1,13 +1,13 @@
 ---
 name: "agentearth-crypto-market"
-description: "用 CoinGecko 按币种、交易对或合约查比特币、以太坊及其他数字资产的价格、市值、成交量、K 线和历史走势。可核对去中心化交易池、NFT 合约和衍生品市场数据，或用 GeckoTerminal 查近期更新的代币与元数据。按链、计价币种与周期比较交易市场。"
+description: "用 CoinGecko、GeckoTerminal 与 RootData 一站式研究加密货币行情与 Web3 项目生态。覆盖比特币、以太坊及全链代币的实时与历史价格、市值、成交量、K 线、衍生品、DEX 流动性池与 NFT 合约数据，并按关键词、X 账号、项目 ID 或合约地址深挖加密项目、风投机构（VC）、投资方及团队背景。"
 version: "1.0.0"
 author: "AgentEarth"
 ---
 
 # agentearth-crypto-market
 
-用 CoinGecko 按币种、交易对或合约查比特币、以太坊及其他数字资产的价格、市值、成交量、K 线和历史走势。可核对去中心化交易池、NFT 合约和衍生品市场数据，或用 GeckoTerminal 查近期更新的代币与元数据。按链、计价币种与周期比较交易市场。
+用 CoinGecko、GeckoTerminal 与 RootData 一站式研究加密货币行情与 Web3 项目生态。覆盖比特币、以太坊及全链代币的实时与历史价格、市值、成交量、K 线、衍生品、DEX 流动性池与 NFT 合约数据，并按关键词、X 账号、项目 ID 或合约地址深挖加密项目、风投机构（VC）、投资方及团队背景。
 
 请直接调用下方列出的 MCP 工具，不要自行向任何 HTTP 接口发送请求；身份认证已由连接器处理。
 

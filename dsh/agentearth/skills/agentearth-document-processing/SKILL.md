@@ -1,13 +1,13 @@
 ---
 name: "agentearth-document-processing"
-description: "从 PDF、Word、PowerPoint、Excel、截图或扫描件提取正文、表格、票据字段和可读文字，按输入格式转换文件、合并 PDF、读写 PDF 元数据，整理结构化结果并保留页码和出处。也可用 Moondream 为参考图、商品图或一批图片生成画面说明，识别主体、场景和物品属性并整理可检索的素材标签。可提供单张图片的公开 HTTPS 链接查询画面细节。"
+description: "端到端处理文档解析、多场景 OCR 与多模态图文视频理解。支持 PDF、Word、PowerPoint、Excel 与扫描件的正文表格抽取、格式转换与 PDF 合并及元数据编辑；集成 Google Cloud Vision 多语言图片 OCR 与商品图文字/价签/徽章 OCR；并结合 Moondream、多图对比问答与 MP4 逐镜头视频理解，高效提取画面信息与内容总结。"
 version: "1.0.0"
 author: "AgentEarth"
 ---
 
 # agentearth-document-processing
 
-从 PDF、Word、PowerPoint、Excel、截图或扫描件提取正文、表格、票据字段和可读文字，按输入格式转换文件、合并 PDF、读写 PDF 元数据，整理结构化结果并保留页码和出处。也可用 Moondream 为参考图、商品图或一批图片生成画面说明，识别主体、场景和物品属性并整理可检索的素材标签。可提供单张图片的公开 HTTPS 链接查询画面细节。
+端到端处理文档解析、多场景 OCR 与多模态图文视频理解。支持 PDF、Word、PowerPoint、Excel 与扫描件的正文表格抽取、格式转换与 PDF 合并及元数据编辑；集成 Google Cloud Vision 多语言图片 OCR 与商品图文字/价签/徽章 OCR；并结合 Moondream、多图对比问答与 MP4 逐镜头视频理解，高效提取画面信息与内容总结。
 
 请直接调用下方列出的 MCP 工具，不要自行向任何 HTTP 接口发送请求；身份认证已由连接器处理。
 
