@@ -1,13 +1,13 @@
 ---
 name: "agentearth-text-analysis"
-description: "用 Deepgram Read 等分析用户提供的评论、客服记录、访谈稿和问卷，提取主题、情感、意图和摘要。也可用 Claude 或 Gemini 按给定文字提问、归纳重点，比较多份材料并定位需复核的原话，按主题整理成简报。"
+description: "集成多模型文本对话与专业文本洞察能力。一方面支持调用 GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等大模型进行问答、写作改写、代码辅助、多份材料横向对比与结构化 JSON 输出；另一方面通过 Deepgram Read 深度分析评论、客服记录、访谈稿与问卷，精准提炼主题、情感、意图与简报要点。"
 version: "1.0.0"
 author: "AgentEarth"
 ---
 
 # agentearth-text-analysis
 
-用 Deepgram Read 等分析用户提供的评论、客服记录、访谈稿和问卷，提取主题、情感、意图和摘要。也可用 Claude 或 Gemini 按给定文字提问、归纳重点，比较多份材料并定位需复核的原话，按主题整理成简报。
+集成多模型文本对话与专业文本洞察能力。一方面支持调用 GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等大模型进行问答、写作改写、代码辅助、多份材料横向对比与结构化 JSON 输出；另一方面通过 Deepgram Read 深度分析评论、客服记录、访谈稿与问卷，精准提炼主题、情感、意图与简报要点。
 
 请直接调用下方列出的 MCP 工具，不要自行向任何 HTTP 接口发送请求；身份认证已由连接器处理。
 

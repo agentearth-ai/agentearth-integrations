@@ -1,0 +1,23 @@
+{
+  "id": "agentearth",
+  "name": "AgentEarth",
+  "description": "The all-in-one toolkit. Access 2,800+ tools for AI image and video generation, e-commerce analytics, social media research, financial data, and web search. One sign-in, no API keys required.",
+  "version": "0.2.0",
+  "categories": [
+    "integrations"
+  ],
+  "skills": [
+    "./skills"
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  },
+  "mcpServers": {
+    "agentearth": {
+      "url": "https://agentearth.ai/mcp-server/r/57aUcGbJ",
+      "transport": "streamable-http",
+      "auth": "oauth"
+    }
+  }
+}

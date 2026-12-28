@@ -1,13 +1,13 @@
 ---
 name: "agentearth-video-studio"
-description: "用可灵、即梦 Seedance、Veo、PixVerse、Vidu、Pika、海螺、通义万相、腾讯混元或 Muse 生成广告、商品展示、开箱和角色短片。按模型可用文字、图片、参考视频或首尾帧，设置镜头运动、时长、画幅、角色参考和原生音频，也可让静态图动起来、在两帧间生成过渡或按片尾继续生成镜头。"
+description: "汇聚可灵、即梦 Seedance、Veo、PixVerse、Vidu、Pika、海螺、通义万相、HappyWan、MAGI-2（Sand AI）、腾讯混元与 Muse 等主流 AI 视频大模型，面向广告、商品展示、开箱与角色短片创作。支持文生视频、图生视频、首尾帧过渡、镜头续写与多模态参考，精细控制运镜、时长、画幅、角色一致性与原生伴音。"
 version: "1.0.0"
 author: "AgentEarth"
 ---
 
 # agentearth-video-studio
 
-用可灵、即梦 Seedance、Veo、PixVerse、Vidu、Pika、海螺、通义万相、腾讯混元或 Muse 生成广告、商品展示、开箱和角色短片。按模型可用文字、图片、参考视频或首尾帧，设置镜头运动、时长、画幅、角色参考和原生音频，也可让静态图动起来、在两帧间生成过渡或按片尾继续生成镜头。
+汇聚可灵、即梦 Seedance、Veo、PixVerse、Vidu、Pika、海螺、通义万相、HappyWan、MAGI-2（Sand AI）、腾讯混元与 Muse 等主流 AI 视频大模型，面向广告、商品展示、开箱与角色短片创作。支持文生视频、图生视频、首尾帧过渡、镜头续写与多模态参考，精细控制运镜、时长、画幅、角色一致性与原生伴音。
 
 请直接调用下方列出的 MCP 工具，不要自行向任何 HTTP 接口发送请求；身份认证已由连接器处理。
 

@@ -1,13 +1,13 @@
 ---
 name: "agentearth-crossborder-market-products"
-description: "查 Amazon、Shopee、Temu、Walmart、TikTok Shop 和速卖通商品，按站点、关键词、类目、链接或 ASIN 比较规格、变体、价格、榜单、历史销量和评价。可按类目比较表现、口碑与相似商品，读指定 ASIN 的亚马逊 A+ 内容，或用 Google Shopping 核对公开报价。按站点、币种和时段整理。"
+description: "覆盖 Amazon、Shopify、Shopee、Temu、Walmart、TikTok Shop、速卖通与 Google Shopping 的跨境选品与比价分析。支持关键词检索、ASIN/链接详情、亚马逊 A+ 内容读取，以及 Shopify、Amazon、速卖通的以图搜同款，全面对比商品规格变体、价格、榜单排名、历史销量与买家口碑。"
 version: "1.0.0"
 author: "AgentEarth"
 ---
 
 # agentearth-crossborder-market-products
 
-查 Amazon、Shopee、Temu、Walmart、TikTok Shop 和速卖通商品，按站点、关键词、类目、链接或 ASIN 比较规格、变体、价格、榜单、历史销量和评价。可按类目比较表现、口碑与相似商品，读指定 ASIN 的亚马逊 A+ 内容，或用 Google Shopping 核对公开报价。按站点、币种和时段整理。
+覆盖 Amazon、Shopify、Shopee、Temu、Walmart、TikTok Shop、速卖通与 Google Shopping 的跨境选品与比价分析。支持关键词检索、ASIN/链接详情、亚马逊 A+ 内容读取，以及 Shopify、Amazon、速卖通的以图搜同款，全面对比商品规格变体、价格、榜单排名、历史销量与买家口碑。
 
 请直接调用下方列出的 MCP 工具，不要自行向任何 HTTP 接口发送请求；身份认证已由连接器处理。
 

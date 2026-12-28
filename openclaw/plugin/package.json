@@ -1,0 +1,13 @@
+{
+  "name": "openclaw-agentearth",
+  "version": "0.2.0",
+  "description": "The all-in-one toolkit. Access 2,800+ tools for AI image and video generation, e-commerce analytics, social media research, financial data, and web search. One sign-in, no API keys required.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ]
+  }
+}
